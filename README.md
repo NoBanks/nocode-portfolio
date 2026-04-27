@@ -20,11 +20,11 @@ Two short deck videos with original NoBanks music.
 
 **Your AI bill is too high (smarter routing, local inference, same quality):**
 
-<!-- DROP-VIDEO-1 -->
+https://github.com/user-attachments/assets/bbe26651-97b7-4d76-b6e3-eaf84ab193b1
 
 **40 to 50 percent blended bill reduction (the structural arbitrage):**
 
-<!-- DROP-VIDEO-2 -->
+https://github.com/user-attachments/assets/e5edd29d-6691-4c4b-9647-bcbf1d9b881b
 
 ---
 
